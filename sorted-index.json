@@ -1,0 +1,751 @@
+{
+ "total": 3439,
+ "tiers": {
+  "B": 1980,
+  "C": 545,
+  "A": 897,
+  "D": 17
+ },
+ "lanes": {
+  "MAZ — ویدیو و کرکتر": [
+   {
+    "name": "maz",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "ai-video",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "cinematic-video",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "photoreal-image",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "blender-video-editing",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "motion-graphics-music-video-noimage",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "blender-animation",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "blender-character-rigging",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "brand-launch-video-star",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "ffmpeg-skill",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "motionmaxxing",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "nanothumbnail",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   }
+  ],
+  "KAZ — تبلیغات و برند": [
+   {
+    "name": "kaz",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "copywriting",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "brand-launch-video-star",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "competitive-ads-extractor",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "brand",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "marketing-ideas",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "muse-ugc-video",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "paid-ads",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "brand-guidelines",
+    "score": 9,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "copywriter",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "marketing-ops",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "ad-creative",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   }
+  ],
+  "DAZ — پول و فرصت": [
+   {
+    "name": "daz",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "divar",
+    "score": 9,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "saas-revenue-growth-metrics",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "business-model",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "startup-canvas",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "monetization-strategy",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "business-health-diagnostic",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "notion-template-business",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pricing-strategy",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "finance-based-pricing-advisor",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "marketing-demand-acquisition",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "micro-saas-launcher",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   }
+  ],
+  "UNQTEEN — محتوا و کامبوی": [
+   {
+    "name": "kamboy-character",
+    "score": 9,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "kamboy-illustration",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "cultural-mag",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "adamak",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "hyperstory-story-engine",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "hyperstory-hyperstory",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "content-research-writer",
+    "score": 13,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "hyperstory-publish-pack",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "yt-script",
+    "score": 9,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "hook-development",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "content-creator",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "content-engine",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   }
+  ],
+  "شغل و رزومه": [
+   {
+    "name": "close_job_application_loop",
+    "score": 2,
+    "tier": "D",
+    "house": false
+   },
+   {
+    "name": "tailored-resume-generator",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "interview-prep-generator",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "resume-tailor",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "resume-version-manager",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "job-application-agent",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "career-changer-translator",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "review-resume",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "curviate-jobs",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "discovery-interview-prep",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "interview-script",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "job-description-analyzer",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   }
+  ],
+  "ریسرچ و دیتا و OSINT": [
+   {
+    "name": "scrapling",
+    "score": 10,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "osint-investigator",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "data-data-visualization",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "data-processing-ray-data",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "database",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "anndata",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "brenda-database",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "content-research-writer",
+    "score": 13,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "data-privacy-compliance",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "database-schema-designer",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "dummy-dataset",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "exploratory-data-analysis",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   }
+  ],
+  "ترید و فایننس": [
+   {
+    "name": "interactive-portfolio",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "marketing-ideas",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "marketplace",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "market-sizing",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "feature-investment-advisor",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "franchise-marketer",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "market-researcher",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "marketing-ops",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "portfolio-case-study-writer",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "market-research",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "market-segments",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "marketing-strategy-pmm",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   }
+  ],
+  "دامپزشکی و علم": [
+   {
+    "name": "pyhealth",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "healthcare-sovereign-health-systems-agent",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "competitive-intelligence",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "healthcare-clinical-evidence-agent",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "competitive-ads-extractor",
+    "score": 12,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "competitor-analysis",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "clinical-reports",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "clinical-decision-support",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "clinicaltrials-database",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "competitor-alternatives",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "featured-snippet-optimizer",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "marketing-competitive-brief",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   }
+  ],
+  "کد و ساخت ابزار": [
+   {
+    "name": "webapp-testing",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "n8n-code-python",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "progressive-web-app",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "backend-to-frontend-handoff-docs",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "frontend-to-backend-requirements",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "sqlmap-database-pentesting",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "reactome-database",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "web-security-testing",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "gsap-react",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "api-security-testing",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "frontend-testing",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "android-cicd",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   }
+  ],
+  "سند و نوشتار": [
+   {
+    "name": "pdf",
+    "score": 11,
+    "tier": "A",
+    "house": true
+   },
+   {
+    "name": "clinical-reports",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "documentation-pro",
+    "score": 9,
+    "tier": "A",
+    "house": false
+   },
+   {
+    "name": "avoid-ai-writing",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "quality-documentation-manager",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pdf-anthropic",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pdf-fill-studio",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pdf-official",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pdf-processing",
+    "score": 7,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "documentation",
+    "score": 6,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "pdf-pro",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   },
+   {
+    "name": "runbook-writer",
+    "score": 8,
+    "tier": "B",
+    "house": false
+   }
+  ]
+ }
+}
